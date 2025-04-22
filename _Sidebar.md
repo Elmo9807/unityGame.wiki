@@ -2,7 +2,7 @@
 - [Game Mechanics](https://github.com/Elmo9807/unityGame/wiki/Game-Mechanics#core-gameplay-loop)
 - [Levels & Progression](https://github.com/Elmo9807/unityGame/wiki/Levels-&-Progression#level-design)
 - [User Interface](https://github.com/Elmo9807/unityGame/wiki/User-Interface#menu--navigation)
-- [Technical Aspects](https://github.com/Elmo9807/unityGame/wiki/Technical-Aspecta#game-engine)
+- [Technical Aspects](https://github.com/Elmo9807/unityGame/wiki/Technical-Aspects)
 - [Characters](https://github.com/Elmo9807/unityGame/wiki/Characters#characters)
 - [Art & Audio](https://github.com/Elmo9807/unityGame/wiki/Arts-&-Audios#art-style)
 - [Milestones](https://github.com/Elmo9807/unityGame/wiki/Milestones#week1)
