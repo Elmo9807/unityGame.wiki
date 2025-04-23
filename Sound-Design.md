@@ -29,8 +29,8 @@ This section goes over the implementation and approach towards creating an immer
 |**Music**|Smooth transitions based on player parameters|Volume fade in/out through transition timelines|
 
 ### Adaptive audio techniques
-- Pitch randomisation/Multiple sample randomisation: Applied on frequently triggered sounds to avoid listener's fatigue
-- Parameter automation: Used to change FMOD EventInstances contextually based on given paremeters (e.g. calm music at spawn, intense music at boss room)
+- **Pitch randomisation / Multiple sample randomisation**: Applied on frequently triggered sounds to avoid listener's fatigue
+- **Parameter automation**: Used to change FMOD EventInstances contextually based on given paremeters (e.g. calm music at spawn, intense music at boss room)
 
 ### FMOD Workflow
 - Create events in FMOD Studio (e.g. `event:/Player/Combat/SwordHit`)
