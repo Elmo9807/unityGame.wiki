@@ -8,9 +8,9 @@ This section goes over the implementation and approach towards creating an immer
 - Implement strategies to avoid listener's fatigue
 
 ### Tools used
-- FMOD Studio: A third-party audio engine used to handle all things sound in Unity.
-- FL Studio: The Digital Audio Workstation behind all of the music created
-- Sound samples: Sourced from the public domain, e.g. Itch.io and Freesound.org
+- **FMOD Studio**: A third-party audio engine used to handle all things sound in Unity.
+- **FL Studio**: The Digital Audio Workstation behind all of the music created
+- **Sound samples**: Sourced from the public domain, e.g. Itch.io and Freesound.org
 
 ### Different Types of Sound
 |Category|Example sounds|Notes|
