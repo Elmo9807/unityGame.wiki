@@ -4,7 +4,8 @@
 - [User Interface](https://github.com/Elmo9807/unityGame/wiki/User-Interface#menu--navigation)
 - [Technical Aspects](https://github.com/Elmo9807/unityGame/wiki/Technical-Aspects)
 - [Characters](https://github.com/Elmo9807/unityGame/wiki/Characters#characters)
-- [Art & Audio](https://github.com/Elmo9807/unityGame/wiki/Arts-&-Audios#art-style)
+- [Art](https://github.com/Elmo9807/unityGame/wiki/Arts-&-Audios#art-style)
+- [Sound Design](https://github.com/Elmo9807/unityGame/wiki/Sound-Design)
 - [Milestones](https://github.com/Elmo9807/unityGame/wiki/Milestones#week1)
 
 
