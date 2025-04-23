@@ -30,7 +30,7 @@ This section goes over the implementation and approach towards creating an immer
 
 ### Adaptive audio techniques
 - **Pitch randomisation / Multiple sample randomisation**: Applied on frequently triggered sounds to avoid listener's fatigue
-- **Parameter automation**: Used to change FMOD EventInstances contextually based on given paremeters (e.g. calm music at spawn, intense music at boss room)
+- **Parameter automation**: Used to change [FMOD event instances](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html) contextually based on given paremeters (e.g. calm music at spawn, intense music at boss room)
 
 ### FMOD Workflow
 - Create events in FMOD Studio (e.g. `event:/Player/Combat/SwordHit`)
