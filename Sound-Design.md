@@ -1,23 +1,4 @@
 ## Overview
-- Source sound effects and design them with suitable tools to combat, UI, player actions, and ambience. 
-- Create music that adapts to the player's surroundings.
-- Ensure the audio syncs and avoids listener's fatigue.
-
-### Tools
-- FMOD Studio: A third-party software used as the primary sound-effects engine, intead of Unity's built-in engine.
-- Sourced assets: SFX samples sourced from public-domain libraries (e.g. Freesound, Itch.io).
-- FL Studio: Digital Audio Workstation used to create music.
-
-### Examples of Sound
-
-|   Category   | Sounds                          | Notes                              |
-|--------------|------------------------------------------|-------------------------------------|
-| **Ambience**     | wind, ruins, distant echoes     | loops subtly, creates mood that of an eerie dungeon          |
-| **SFX**          | attack, jump, footsteps, ui, death   | spatialised, allowing player to identify direction of sounds  |
-| **Music**        | low strings, glockenspiel and vibraphone         | adaptive to gameplay intensity      |
-
-
-## Overview
 This section goes over the implementation and approach towards creating an immersive soundscape for the player.
 
 ### Tasks
