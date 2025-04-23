@@ -38,8 +38,8 @@ This section goes over the implementation and approach towards creating an immer
 | **SFX**| attack, jump, footsteps, ui, death| spatialised, allowing player to identify direction of sounds|
 | **Music**| low strings, glockenspiel and vibraphone | adaptive to gameplay intensity|
 
+## Implementation
 ### Sound implementation examples
-
 |Sound|FMOD Implementation|Adaptive audio techniques|
 |----------|---------------|----------------|
 |**Jump**|PlayOneShot()|Pitch randomisation|
