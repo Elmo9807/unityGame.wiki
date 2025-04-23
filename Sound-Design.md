@@ -23,8 +23,8 @@ This section goes over the implementation and approach towards creating an immer
 ### Sound implementation examples
 |Sound|FMOD Implementation|Adaptive audio techniques|
 |----------|---------------|----------------|
-|**Jump**|PlayOneShot()|Pitch randomisation|
-|**Enemy footsteps**|PlayOneShot()|Randomising playing multiple different samples, pitch randomisation, spatialised|
+|**Jump**|`PlayOneShot()`|Pitch randomisation|
+|**Enemy footsteps**|`PlayOneShot()`|Randomising playing multiple different samples, pitch randomisation, spatialised|
 |**Mage levitation**|FMOD EventInstance|Spatialised, looping|
 |**Music**|Smooth transitions based on player parameters|Volume fade in/out through transition timelines|
 
@@ -35,4 +35,4 @@ This section goes over the implementation and approach towards creating an immer
 ### FMOD Workflow
 - Create events in FMOD Studio (e.g. `event:/Player/Combat/SwordHit`)
 - Store references of events in FMODEvents.cs script in Unity using EventReference
-- Initialise sound engine and play events using AudioManager.cs, using methods like PlayOneShot(reference, position), or CreateInstance(reference)
+- Initialise sound engine and play events using AudioManager.cs, using methods like `PlayOneShot(reference, position)`, or `CreateInstance(reference)`
